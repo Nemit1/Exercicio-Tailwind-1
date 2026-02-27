@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercicio Tailwind</title>
+  <meta name="description" content="Um exercicio de tailwind que abre um elemento escondido ao clicar no elemento principal.">
+  <link rel="stylesheet" href="/src/output.css">
+</head>
+
+<body>
+
+  <div class="grid gap-4">
+    <h1 class="font-bold tracking-wide text-2xl">Escolha a sua</h1>
+    <div>
+      <input class="peer/nimbus" type="radio" name="produto" value="nimbus" id="nimbus">
+      <label class="inline-grid grid-cols-[200px_auto] bg-blue-300 hover:bg-blue-600 peer-checked/nimbus:bg-blue-900 rounded p-2" for="nimbus">Nimbus Stark <span>R$ 4999</span> </label>
+      <ul class="hidden peer-checked/nimbus:block bg-blue-300 rounded ml-5 mt-1 w-max p-1">
+        <li>Motor Elétrico </li>
+        <li>Fibra de Carbono</li>
+        <li>50 km/h </li>
+        <li>Rastreador</li>
+      </ul>
+    </div>
+    <div>
+      <input class="peer/magic" type="radio" name="produto" value="magic" id="magic">
+      <label class="inline-grid grid-cols-[200px_auto] bg-blue-300 hover:bg-blue-600 peer-checked/magic:bg-blue-900 rounded p-2" for="magic">Magic Might <span>R$ 2499</span> </label>
+      <ul class="hidden peer-checked/magic:block bg-blue-300 rounded ml-5 mt-1 w-max p-1">
+        <li>Motor Elétrico </li>
+        <li>Fibra de Carbono</li>
+        <li>40 km/h </li>
+        <li>Rastreador</li>
+      </ul>
+    </div>
+    <div>
+      <input class="peer/nebula" type="radio" name="produto" value="nebula" id="nebula">
+      <label class="inline-grid grid-cols-[200px_auto] bg-blue-300 hover:bg-blue-600 peer-checked/nebula:bg-blue-900 rounded p-2" for="nebula">Nebula Cosmic <span>R$ 3999</span> </label>
+      <ul class="hidden peer-checked/nebula:block bg-blue-300 rounded ml-5 mt-1 w-max p-1">
+        <li>Motor Elétrico </li>
+        <li>Fibra de Carbono</li>
+        <li>30 km/h </li>
+        <li>Rastreador</li>
+      </ul>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
